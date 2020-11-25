@@ -1,4 +1,4 @@
-How to install Neofetch and enable it in Bash shell
+How to install neofetchand enable it in bash shell
 
 `sudo apt install neofetch -y
 
